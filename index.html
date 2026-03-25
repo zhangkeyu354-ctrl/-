@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="果趣翻翻乐：36 张卡牌、18 组配对，适合手机直接点开玩的可爱记忆翻牌小游戏。">
+  <meta name="theme-color" content="#ffb24a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="果趣翻翻乐">
+  <meta property="og:title" content="果趣翻翻乐">
+  <meta property="og:description" content="点开就能玩的可爱翻牌小游戏，6x6 共 18 对卡牌。">
+  <meta property="og:type" content="website">
+  <title>果趣翻翻乐</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./style.css?v=20260325-13">
+</head>
+<body>
+  <div class="bg-orb bg-orb-left" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-right" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <section class="hero panel">
+      <div class="hero-copy">
+        <p class="eyebrow">6 x 6 Memory Match</p>
+        <h1>果趣翻翻乐</h1>
+        <p class="hero-text">
+          36 张卡牌，18 组配对。卡面走的是你给的那种小水果插画风，
+          混进几只小动物，让整盘看起来更活泼一点。
+        </p>
+        <p class="hero-tip">
+          每局开始会自动预览 2.4 秒，记住位置后再开翻。
+        </p>
+      </div>
+
+      <div class="hero-side">
+        <div class="stats-grid">
+          <article class="stat-card tilt-left">
+            <span class="stat-label">步数</span>
+            <strong id="movesValue" class="stat-value">0</strong>
+          </article>
+          <article class="stat-card tilt-right">
+            <span class="stat-label">用时</span>
+            <strong id="timeValue" class="stat-value">00:00</strong>
+          </article>
+          <article class="stat-card tilt-left">
+            <span class="stat-label">配对</span>
+            <strong id="pairsValue" class="stat-value">0 / 18</strong>
+          </article>
+          <article class="stat-card tilt-right">
+            <span class="stat-label">最佳</span>
+            <strong id="bestValue" class="stat-value best-value">等待挑战</strong>
+          </article>
+        </div>
+
+        <div class="control-row">
+          <button id="restartButton" class="primary-button" type="button">重新洗牌</button>
+          <button id="musicButton" class="secondary-button" type="button" aria-pressed="true">音乐：开</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="board-stage panel">
+      <div class="stage-head">
+        <div>
+          <h2>记忆棋盘</h2>
+          <p>翻开两张相同图案即可配对，全部找齐就获胜。</p>
+        </div>
+        <span id="stageStatus" class="stage-pill">开局预览中</span>
+      </div>
+
+      <div id="gameBoard" class="game-board" aria-label="6 x 6 记忆翻牌棋盘"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <section id="winOverlay" class="overlay hidden" aria-hidden="true">
+    <div class="overlay-card">
+      <p class="overlay-tag">全部配对完成</p>
+      <h2>这一局收尾得很漂亮</h2>
+      <p id="resultSummary" class="overlay-summary">用时 00:00，步数 0。</p>
+      <button id="overlayRestartButton" class="primary-button" type="button">再来一局</button>
+    </div>
+  </section>
+
+  <script src="./script.js?v=20260325-13"></script>
+</body>
+</html>
