@@ -1,0 +1,17 @@
+{
+  "name": "果趣翻翻乐",
+  "short_name": "翻翻乐",
+  "description": "36 张卡牌、18 组配对的可爱记忆翻牌小游戏。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6ecd8",
+  "theme_color": "#ffb24a",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
